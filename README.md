@@ -4,9 +4,9 @@
 
 A free Windows launcher for Minecraft: Java Edition. Each version you play keeps its own worlds, mods and settings.
 
-### [Download for Windows](https://github.com/IAmDrCat/Lowdy-launcher/releases/latest/download/lowdy-launcher-windows.zip)
+### [Download for Windows](https://github.com/IAmDrCat/Lowdy-launcher/raw/main/lowdy-launcher-windows.zip)
 
-For 64-bit Windows 10 and 11. [What's new](https://github.com/IAmDrCat/Lowdy-launcher/releases) | [Website](https://lowdy.app) | [Help](https://lowdy.app/help.html)
+For 64-bit Windows 10 and 11. [What's new](CHANGELOG.md) | [Website](https://lowdy.app) | [Help](https://lowdy.app/help.html)
 
 ## Install
 
@@ -49,12 +49,12 @@ After that, Lowdy keeps itself up to date.
 
 **Why does CurseForge ask for a key?** CurseForge only answers programs that have a key. It's free, and Lowdy [shows you how to get it](https://lowdy.app/help.html#curseforge). Modrinth works without one.
 
-**How do I check my download?** Each [release](https://github.com/IAmDrCat/Lowdy-launcher/releases) lists the SHA-256 of its zip. In PowerShell, run `Get-FileHash lowdy-launcher-windows.zip` and compare.
+**How do I check my download?** The [list of changes](CHANGELOG.md) has the SHA-256 of the newest zip. In PowerShell, run `Get-FileHash lowdy-launcher-windows.zip` and compare.
 
 **Something is broken?** [Tell us here](https://github.com/IAmDrCat/Lowdy-launcher/issues/new/choose).
 
 ## About the files here
 
-Lowdy reads `latest.json` to find its newest version and downloads it from the zip next to it. To get Lowdy yourself, use the download link above. The source code isn't in this repository.
+Lowdy reads `latest.json` to find its newest version and downloads it from the zip with that version number. To get Lowdy yourself, use the download link above. The source code isn't in this repository.
 
 Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
