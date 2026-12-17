@@ -1,0 +1,11 @@
+name: Idea
+description: Something Lowdy should be able to do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to do?
+      description: Tell us what you want to get done, and how you do it now.
+    validations:
+      required: true

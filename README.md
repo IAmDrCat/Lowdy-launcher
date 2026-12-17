@@ -1,5 +1,60 @@
-# Lowdy Launcher updates
+<p align="center"><a href="https://lowdy.app"><img src="images/banner.png" alt="Lowdy: one launcher for every Minecraft you play" width="100%"></a></p>
 
-Lowdy gets its new versions from here by itself. `latest.json` names the newest one.
+# Lowdy Launcher
+
+A free Windows launcher for Minecraft: Java Edition. Each version you play keeps its own worlds, mods and settings.
+
+### [Download for Windows](https://github.com/IAmDrCat/Lowdy-launcher/releases/latest/download/lowdy-launcher-windows.zip)
+
+For 64-bit Windows 10 and 11. [What's new](https://github.com/IAmDrCat/Lowdy-launcher/releases) | [Website](https://lowdy.app) | [Help](https://lowdy.app/help.html)
+
+## Install
+
+1. Open the zip and drag `lowdy-launcher.exe` out of it. Then open it.
+2. If Windows says it protected your PC, choose **More info**, then **Run anyway**. Windows does this with programs it hasn't seen much. Only continue if your download came from here or from [lowdy.app](https://lowdy.app).
+3. Choose **Install**. Lowdy adds a shortcut to the Start menu, and you can delete the download.
+
+After that, Lowdy keeps itself up to date.
+
+## What it does
+
+**Games**
+- Every version in Mojang's list, with the right Java for each
+- Fabric, Quilt, NeoForge and Forge
+- Mods, resource packs, shaders and modpacks from Modrinth and CurseForge, showing only what fits your version
+- World backups, screenshots, and a plain explanation when the game crashes
+
+**Servers**
+- Vanilla, Paper, Fabric, Quilt, NeoForge and Forge, or a whole server modpack
+- Console, player lists, plugins, and backups while people play
+- Only lets in players you invited, until you change that
+
+**Accounts**
+- Several Microsoft accounts, and a different one for any instance
+- Skins, capes and player names, with a figure to try skins on
+
+**Moving in**
+- Copies instances from Prism Launcher, MultiMC, ATLauncher, CurseForge and the Minecraft Launcher
+- Opens and exports modpack files
+
+| A server for your friends | Try a skin on first |
+|---|---|
+| ![A running server with its console and two players](images/app-server.webp) | ![The skin window with a figure in a green shirt](images/app-skin.webp) |
+
+## Questions
+
+**Do I need to own Minecraft?** For the full game, yes. The demo works without signing in, on Minecraft 1.6 and later.
+
+**Does Lowdy see my password?** No. You sign in on Microsoft's own page. [What Lowdy stores and connects to](https://lowdy.app/privacy.html)
+
+**Why does CurseForge ask for a key?** CurseForge only answers programs that have a key. It's free, and Lowdy [shows you how to get it](https://lowdy.app/help.html#curseforge). Modrinth works without one.
+
+**How do I check my download?** Each [release](https://github.com/IAmDrCat/Lowdy-launcher/releases) lists the SHA-256 of its zip. In PowerShell, run `Get-FileHash lowdy-launcher-windows.zip` and compare.
+
+**Something is broken?** [Tell us here](https://github.com/IAmDrCat/Lowdy-launcher/issues/new/choose).
+
+## About the files here
+
+Lowdy reads `latest.json` to find its newest version and downloads it from the zip next to it. To get Lowdy yourself, use the download link above. The source code isn't in this repository.
 
 Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
