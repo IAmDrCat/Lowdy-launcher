@@ -4,6 +4,8 @@
 
 A free Windows launcher for Minecraft: Java Edition. Each version you play keeps its own worlds, mods and settings.
 
+> **Lowdy was coded by Claude, Anthropic's AI. I take no credit for it.**
+
 ### [Download for Windows](https://github.com/IAmDrCat/Lowdy-launcher/raw/main/lowdy-launcher-windows.zip)
 
 For 64-bit Windows 10 and 11. [What's new](CHANGELOG.md) | [Website](https://lowdy.app) | [Help](https://lowdy.app/help.html)
@@ -57,4 +59,4 @@ After that, Lowdy keeps itself up to date.
 
 Lowdy reads `latest.json` to find its newest version and downloads it from the zip with that version number. To get Lowdy yourself, use the download link above. The source code isn't in this repository.
 
-Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
+Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft. Not an Anthropic product either.
