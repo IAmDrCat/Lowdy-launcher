@@ -6,15 +6,17 @@ A free Windows launcher for Minecraft: Java Edition. Each version you play keeps
 
 > **Lowdy was coded by Claude, Anthropic's AI. I take no credit for it.**
 
-### [Download for Windows](https://github.com/IAmDrCat/Lowdy-launcher/raw/main/lowdy-launcher-windows.zip)
+### [Download Setup for Windows](https://github.com/IAmDrCat/Lowdy-launcher/raw/main/lowdy-launcher-setup.exe)
 
-For 64-bit Windows 10 and 11. [What's new](CHANGELOG.md) | [Website](https://lowdy.app) | [Help](https://lowdy.app/help.html)
+For 64-bit Windows 10 and 11. Prefer no Setup? [Get the zip](https://github.com/IAmDrCat/Lowdy-launcher/raw/main/lowdy-launcher-windows.zip). [What's new](CHANGELOG.md) | [Website](https://lowdy.app) | [Help](https://lowdy.app/help.html)
 
 ## Install
 
-1. Open the zip and drag `lowdy-launcher.exe` out of it. Then open it.
-2. If Windows says it protected your PC, choose **More info**, then **Run anyway**. Windows does this with programs it hasn't seen much. Only continue if your download came from here or from [lowdy.app](https://lowdy.app).
-3. Choose **Install**. Lowdy adds a shortcut to the Start menu, and you can delete the download.
+1. Open `lowdy-launcher-setup.exe`.
+2. If Windows says it protected your PC, choose **More info**, then **Run anyway**. Windows does this with programs it hasn't seen much. Only continue if your download came from here or from [lowdy.app](https://lowdy.app). If it says **Smart App Control blocked an app**, see [this guide](https://lowdy-launcher.lowdy.app/help.html#smart-app-control).
+3. Choose **Install**. Lowdy goes in the Start menu, and Setup can add a desktop shortcut too. No administrator is needed.
+
+With the zip instead: drag `lowdy-launcher.exe` out of it, open it, and choose **Install** when Lowdy asks.
 
 After that, Lowdy keeps itself up to date.
 
@@ -51,7 +53,7 @@ After that, Lowdy keeps itself up to date.
 
 **Why does CurseForge ask for a key?** CurseForge only answers programs that have a key. It's free, and Lowdy [shows you how to get it](https://lowdy.app/help.html#curseforge). Modrinth works without one.
 
-**How do I check my download?** The [list of changes](CHANGELOG.md) has the SHA-256 of the newest zip. In PowerShell, run `Get-FileHash lowdy-launcher-windows.zip` and compare.
+**How do I check my download?** The [list of changes](CHANGELOG.md) has the SHA-256 of the newest Setup and zip. In PowerShell, run `Get-FileHash lowdy-launcher-setup.exe` and compare.
 
 **Something is broken?** [Tell us here](https://github.com/IAmDrCat/Lowdy-launcher/issues/new/choose).
 
