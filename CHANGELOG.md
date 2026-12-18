@@ -2,9 +2,13 @@
 
 [Download the newest version](https://github.com/IAmDrCat/Lowdy-launcher/raw/main/lowdy-launcher-windows.zip). If you already have Lowdy, it updates by itself.
 
-SHA-256 of `lowdy-launcher-windows.zip` (0.12.1):
+SHA-256 of `lowdy-launcher-windows.zip` (0.13.0):
 
-`7c89ef57375248ee7e9795c723f0c137424066f021478223ae6427c34f8dcd68`
+`710149e48483b6b808e5e74fa2c2eb04aedc9dbbe798e6cd8fbceb02760a7092`
+
+## 0.13.0, 17 December 2026
+- Pick resource packs and shaders that every new instance and modpack gets, already turned on. Open one in Mods and packs and click **Use in new instances**. Manage the list in Settings.
+- A default shader also brings Iris on Fabric, Quilt and NeoForge, since shaders need it
 
 ## 0.12.1, 17 December 2026
 - Lowdy's website is now [lowdy.app](https://lowdy.app)

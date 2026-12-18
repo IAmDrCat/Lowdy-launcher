@@ -23,7 +23,7 @@ After that, Lowdy keeps itself up to date.
 **Games**
 - Every version in Mojang's list, with the right Java for each
 - Fabric, Quilt, NeoForge and Forge
-- Mods, resource packs, shaders and modpacks from Modrinth and CurseForge, showing only what fits your version
+- Mods, resource packs, shaders and modpacks from Modrinth and CurseForge, showing only what fits your version, plus default packs and shaders that every new instance gets
 - World backups, screenshots, and a plain explanation when the game crashes
 
 **Servers**
