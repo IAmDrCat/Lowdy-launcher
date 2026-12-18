@@ -2,13 +2,17 @@
 
 [Download Setup](https://github.com/IAmDrCat/Lowdy-launcher/raw/main/lowdy-launcher-setup.exe) or [the zip without Setup](https://github.com/IAmDrCat/Lowdy-launcher/raw/main/lowdy-launcher-windows.zip). If you already have Lowdy, it updates by itself.
 
-SHA-256 of `lowdy-launcher-setup.exe` (0.13.1):
+SHA-256 of `lowdy-launcher-setup.exe` (0.14.0):
 
-`538f28a2397fce6a6f363a42f460a60db44854960bc0c245f827247d6f26e379`
+`e185e8261b421f5f21e2026a552668061ca165082b2940c1d536210b398a34f6`
 
-SHA-256 of `lowdy-launcher-windows.zip` (0.13.1):
+SHA-256 of `lowdy-launcher-windows.zip` (0.14.0):
 
-`1f62f88c60bebb9281163ce4414d8a71d7d12f8a1970690da257a67bf9e7295e`
+`cf5d6942dc05593f1b04b8e254cb20a14dc10180608338be4538b2fb284f35d2`
+
+## 0.14.0, 18 December 2026
+- A **Game settings** tab on each instance, to change FOV, render distance, framerate, GUI scale, brightness, volume and more without starting the game
+- Game settings for new instances, in Settings. Tick the ones every new instance and modpack should start with, or apply them to all your instances at once
 
 ## 0.13.1, 17 December 2026
 - Each instance has a **Settings** button, also in its **More** menu and when you right-click it in the list
