@@ -2,13 +2,17 @@
 
 [Download Setup](https://github.com/IAmDrCat/Lowdy-launcher/releases/latest/download/lowdy-launcher-setup.exe) or [the zip without Setup](https://github.com/IAmDrCat/Lowdy-launcher/releases/latest/download/lowdy-launcher-windows.zip). If you already have Lowdy, it updates by itself.
 
-SHA-256 of `lowdy-launcher-setup.exe` (0.15.0):
+SHA-256 of `lowdy-launcher-setup.exe` (0.15.1):
 
-`78e92d1efe2d9ca062e9ffe482d934384d40c0ec68815a9c35278423d0fd4f34`
+`2161b3117a087cd76703a591b02d47bc066a10c5eefaad11f068a359f6183c0e`
 
-SHA-256 of `lowdy-launcher-windows.zip` (0.15.0):
+SHA-256 of `lowdy-launcher-windows.zip` (0.15.1):
 
-`0a2385125322f998eba4ac633f4be53856d1aaa82182c51c848df8a5fc8e0017`
+`24a6cc59993510020f674a4fde46c2a8698d1a0294b646f2a2aebae32ebdb1e0`
+
+## 0.15.1, 19 December 2026
+- The buttons above an instance no longer crowd each other while a game runs. **Play as someone else** and **Play another account** moved to the line under Play
+- Lowdy finds a new version as soon as it is out, instead of up to five minutes later
 
 ## 0.15.0, 19 December 2026
 - Play on several accounts at once. **Play as** next to Play starts an instance as any of your accounts, and while a game runs, **Play another account** opens one more window with another account. Each account plays in one game at a time
