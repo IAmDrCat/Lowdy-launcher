@@ -2,13 +2,17 @@
 
 [Download Setup](https://github.com/IAmDrCat/Lowdy-launcher/raw/main/lowdy-launcher-setup.exe) or [the zip without Setup](https://github.com/IAmDrCat/Lowdy-launcher/raw/main/lowdy-launcher-windows.zip). If you already have Lowdy, it updates by itself.
 
-SHA-256 of `lowdy-launcher-setup.exe` (0.14.1):
+SHA-256 of `lowdy-launcher-setup.exe` (0.15.0):
 
-`a9d4bdab7b1c6cc10d7af6d95626661732ea42313064e89d6c1c67e550d3db0f`
+`78e92d1efe2d9ca062e9ffe482d934384d40c0ec68815a9c35278423d0fd4f34`
 
-SHA-256 of `lowdy-launcher-windows.zip` (0.14.1):
+SHA-256 of `lowdy-launcher-windows.zip` (0.15.0):
 
-`2b4ebf8015660a314667f75c90aeaff9fe4bddc43b7e8ef945c4e656a1070f85`
+`0a2385125322f998eba4ac633f4be53856d1aaa82182c51c848df8a5fc8e0017`
+
+## 0.15.0, 19 December 2026
+- Play on several accounts at once. **Play as** next to Play starts an instance as any of your accounts, and while a game runs, **Play another account** opens one more window with another account. Each account plays in one game at a time
+- With several games in one instance, **Stop game** asks which one to stop, and the Log tab shows each player's log
 
 ## 0.14.1, 18 December 2026
 - Settings puts everything for new instances near the top, under **New instances**, and always shows its scrollbar

@@ -35,6 +35,7 @@ After that, Lowdy keeps itself up to date.
 
 **Accounts**
 - Several Microsoft accounts, and a different one for any instance
+- Play on several accounts at once, each in its own game window
 - Skins, capes and player names, with a figure to try skins on
 
 **Moving in**
