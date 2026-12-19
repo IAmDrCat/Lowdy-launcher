@@ -2,13 +2,16 @@
 
 [Download Setup](https://github.com/IAmDrCat/Lowdy-launcher/releases/latest/download/lowdy-launcher-setup.exe) or [the zip without Setup](https://github.com/IAmDrCat/Lowdy-launcher/releases/latest/download/lowdy-launcher-windows.zip). If you already have Lowdy, it updates by itself.
 
-SHA-256 of `lowdy-launcher-setup.exe` (0.15.1):
+SHA-256 of `lowdy-launcher-setup.exe` (0.15.2):
 
-`2161b3117a087cd76703a591b02d47bc066a10c5eefaad11f068a359f6183c0e`
+`50c615594f79d8c2ac0d49bb3c8996b1e666e1b43ff7d7a3c12bb28130785698`
 
-SHA-256 of `lowdy-launcher-windows.zip` (0.15.1):
+SHA-256 of `lowdy-launcher-windows.zip` (0.15.2):
 
-`24a6cc59993510020f674a4fde46c2a8698d1a0294b646f2a2aebae32ebdb1e0`
+`3240a79f403cf55014974e0414029a3bb5243cd84b65f18ff76419ee638bc05d`
+
+## 0.15.2, 19 December 2026
+- Another account joins the first one by itself. Once the first player is on a server or has opened their world to LAN, **Play another account** starts the next one straight into the same place. Untick **Join … on …** at the top of that menu to start at the title screen instead
 
 ## 0.15.1, 19 December 2026
 - The buttons above an instance no longer crowd each other while a game runs. **Play as someone else** and **Play another account** moved to the line under Play
