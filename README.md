@@ -6,9 +6,9 @@ A free Windows launcher for Minecraft: Java Edition. Each version you play keeps
 
 > **Lowdy was coded by Claude, Anthropic's AI. I take no credit for it.**
 
-### [Download Setup for Windows](https://github.com/IAmDrCat/Lowdy-launcher/raw/main/lowdy-launcher-setup.exe)
+### [Download Setup for Windows](https://github.com/IAmDrCat/Lowdy-launcher/releases/latest/download/lowdy-launcher-setup.exe)
 
-For 64-bit Windows 10 and 11. Prefer no Setup? [Get the zip](https://github.com/IAmDrCat/Lowdy-launcher/raw/main/lowdy-launcher-windows.zip). [What's new](CHANGELOG.md) | [Website](https://lowdy.app) | [Help](https://lowdy.app/help.html)
+For 64-bit Windows 10 and 11. Prefer no Setup? [Get the zip](https://github.com/IAmDrCat/Lowdy-launcher/releases/latest/download/lowdy-launcher-windows.zip). [All versions](https://github.com/IAmDrCat/Lowdy-launcher/releases) | [What's new](CHANGELOG.md) | [Website](https://lowdy.app) | [Help](https://lowdy.app/help.html)
 
 ## Install
 
@@ -59,6 +59,6 @@ After that, Lowdy keeps itself up to date.
 
 ## About the files here
 
-Lowdy reads `latest.json` to find its newest version and downloads it from the zip with that version number. To get Lowdy yourself, use the download link above. The source code isn't in this repository.
+Downloads for every version are in [Releases](https://github.com/IAmDrCat/Lowdy-launcher/releases). `latest.json` and the one zip it names stay here because installed copies of Lowdy look for updates in this folder. The source code isn't in this repository.
 
 Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft. Not an Anthropic product either.

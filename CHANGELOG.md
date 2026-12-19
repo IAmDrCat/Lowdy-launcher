@@ -1,6 +1,6 @@
 # What's new in Lowdy
 
-[Download Setup](https://github.com/IAmDrCat/Lowdy-launcher/raw/main/lowdy-launcher-setup.exe) or [the zip without Setup](https://github.com/IAmDrCat/Lowdy-launcher/raw/main/lowdy-launcher-windows.zip). If you already have Lowdy, it updates by itself.
+[Download Setup](https://github.com/IAmDrCat/Lowdy-launcher/releases/latest/download/lowdy-launcher-setup.exe) or [the zip without Setup](https://github.com/IAmDrCat/Lowdy-launcher/releases/latest/download/lowdy-launcher-windows.zip). If you already have Lowdy, it updates by itself.
 
 SHA-256 of `lowdy-launcher-setup.exe` (0.14.1):
 
