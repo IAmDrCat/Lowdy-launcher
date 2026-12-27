@@ -2,13 +2,17 @@
 
 [Download Setup](https://github.com/IAmDrCat/Lowdy-launcher/releases/latest/download/lowdy-launcher-setup.exe) or [the zip without Setup](https://github.com/IAmDrCat/Lowdy-launcher/releases/latest/download/lowdy-launcher-windows.zip). If you already have Lowdy, it updates by itself.
 
-SHA-256 of `lowdy-launcher-setup.exe` (0.15.2):
+SHA-256 of `lowdy-launcher-setup.exe` (0.16.0):
 
-`50c615594f79d8c2ac0d49bb3c8996b1e666e1b43ff7d7a3c12bb28130785698`
+`4152f22b5c80fb2b978ebdbb2fc1d8884581af7d090ef97b2db8c4f2d09ce639`
 
-SHA-256 of `lowdy-launcher-windows.zip` (0.15.2):
+SHA-256 of `lowdy-launcher-windows.zip` (0.16.0):
 
-`3240a79f403cf55014974e0414029a3bb5243cd84b65f18ff76419ee638bc05d`
+`23afe68d9b3303f89ec9b45d1b9102a9069130a05dd9579c97db9655e81e9598`
+
+## 0.16.0, 20 December 2026
+- Mods, packs and shaders whose authors only allow downloads on the CurseForge website have a **Download** button. It opens the CurseForge page that downloads the right file by itself, and Lowdy moves the file from your Downloads folder into the instance as soon as it arrives
+- The same for modpacks: **Download all** in the list of missing files fetches every one of them, and each moves into its folder on its own
 
 ## 0.15.2, 19 December 2026
 - Another account joins the first one by itself. Once the first player is on a server or has opened their world to LAN, **Play another account** starts the next one straight into the same place. Untick **Join … on …** at the top of that menu to start at the title screen instead

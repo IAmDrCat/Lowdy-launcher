@@ -1,7 +1,7 @@
 {
-  "version": "0.15.2",
+  "version": "0.16.0",
   "windows": {
-    "file": "lowdy-launcher-0.15.2.zip",
-    "sha256": "3240a79f403cf55014974e0414029a3bb5243cd84b65f18ff76419ee638bc05d"
+    "file": "lowdy-launcher-0.16.0.zip",
+    "sha256": "23afe68d9b3303f89ec9b45d1b9102a9069130a05dd9579c97db9655e81e9598"
   }
 }
